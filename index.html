@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word-like Editor</title>
+  <link href="https://cdn.quilljs.com/1.3.6/quill.snow.css" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <div class="editor-container">
+
+    <!-- Ribbon Menu -->
+    <div class="ribbon">
+      <!-- File Tab -->
+      <div class="tab file-tab">
+        <button id="newDoc">New</button>
+        <button id="saveDoc">Save</button>
+        <button id="loadDoc">Load</button>
+        <button id="printDoc">Print</button>
+      </div>
+
+      <!-- Home Tab -->
+      <div class="tab home-tab">
+        <select id="fontFamily">
+          <option value="arial">Arial</option>
+          <option value="times-new-roman">Times New Roman</option>
+          <option value="courier-new">Courier New</option>
+          <option value="comic-sans-ms">Comic Sans MS</option>
+        </select>
+
+        <select id="fontSize">
+          <option value="10px">10</option>
+          <option value="12px">12</option>
+          <option value="14px" selected>14</option>
+          <option value="16px">16</option>
+          <option value="18px">18</option>
+          <option value="24px">24</option>
+          <option value="32px">32</option>
+        </select>
+
+        <button class="ql-bold">B</button>
+        <button class="ql-italic">I</button>
+        <button class="ql-underline">U</button>
+        <input type="color" id="fontColor" title="Font Color">
+        <input type="color" id="backgroundColor" title="Background Color">
+        <button id="addComment">Add Comment</button>
+        <button id="addTextBox">Text Box</button>
+        <button id="addShape">Add Shape</button>
+      </div>
+
+      <!-- Layout Tab -->
+      <div class="tab layout-tab">
+        <label>Page Size:
+          <select id="pageSize">
+            <option value="A4">A4</option>
+            <option value="Letter">Letter</option>
+            <option value="Legal">Legal</option>
+          </select>
+        </label>
+
+        <label>Background Color:
+          <input type="color" id="pageColor" value="#ffffff">
+        </label>
+      </div>
+    </div>
+
+    <!-- Editor -->
+    <div id="editor" class="editor"></div>
+  </div>
+
+  <script src="https://cdn.quilljs.com/1.3.6/quill.js"></script>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

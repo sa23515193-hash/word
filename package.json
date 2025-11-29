@@ -1,0 +1,19 @@
+{
+  "name": "my-word-app",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.11",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "quill": "^2.0.3"
+  }
+}

@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #e8ecee;
+}
+
+.editor-container {
+  max-width: 1000px;
+  margin: 20px auto;
+  background: rgb(126, 182, 228);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 10px;
+}
+
+.ribbon {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #e3e3e3;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.tab button, .tab select, .tab input[type="color"] {
+  margin-right: 6px;
+  padding: 6px 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#editor {
+  height: 600px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: #fff;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px){
+  .ribbon {
+    flex-direction: column;
+  }
+}
